@@ -1,0 +1,11 @@
+---
+layout: layouts/page.njk
+title: Find me
+description: All the places to follow Jessica Sewfar.
+permalink: /find-me/
+---
+<p>Follow along wherever you like to hang out:</p>
+{% set socialsClass = "socials-large" %}{% include "partials/socials.njk" %}
+{%- if not (socials | selectattr("url") | length) %}
+<p class="muted">Channel links coming soon.</p>
+{%- endif %}

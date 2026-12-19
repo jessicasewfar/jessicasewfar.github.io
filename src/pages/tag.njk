@@ -1,0 +1,17 @@
+---
+layout: layouts/base.njk
+pagination:
+  data: collections.topicList
+  size: 1
+  alias: topic
+eleventyComputed:
+  title: "Tips tagged “{{ topic }}”"
+permalink: "/tips/tag/{{ topic | slugify }}/"
+---
+<h1>Tips tagged “{{ topic }}”</h1>
+<ul class="post-list">
+  {%- for post in collections.posts | withTag(topic) | reverse %}
+  <li><a href="{{ post.url }}">{{ post.data.title }}</a> <time class="muted" datetime="{{ post.date | isoDate }}">{{ post.date | readableDate }}</time></li>
+  {%- endfor %}
+</ul>
+<p><a href="/tips/">All tips</a></p>

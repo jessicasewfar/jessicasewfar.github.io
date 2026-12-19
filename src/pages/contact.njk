@@ -1,0 +1,26 @@
+---
+layout: layouts/page.njk
+title: Contact
+description: Get in touch with Jessica.
+permalink: /contact/
+---
+{%- if site.formspreeId %}
+<p>Questions, shop suggestions or collaboration ideas? Send me a note.</p>
+<form class="contact-form" action="https://formspree.io/f/{{ site.formspreeId }}" method="POST">
+  <label for="name">Name</label>
+  <input id="name" name="name" type="text" autocomplete="name" required>
+
+  <label for="email">Email</label>
+  <input id="email" name="email" type="email" autocomplete="email" required>
+
+  <label for="message">Message</label>
+  <textarea id="message" name="message" rows="6" required></textarea>
+
+  {#- Honeypot field: hidden from people, bots fill it and get filtered out. -#}
+  <input type="text" name="_gotcha" class="visually-hidden" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+  <button class="button" type="submit">Send</button>
+</form>
+{%- else %}
+<p>A contact form is coming soon. In the meantime, the easiest way to reach me is on one of <a href="/find-me/">my channels</a>.</p>
+{%- endif %}

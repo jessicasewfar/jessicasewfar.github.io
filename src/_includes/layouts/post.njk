@@ -1,0 +1,38 @@
+---
+layout: layouts/base.njk
+---
+<article class="post prose">
+  <header class="post-header">
+    {%- if draft %}<p class="draft-badge">Draft: not visible on the live site</p>{% endif %}
+    <h1>{{ title }}</h1>
+    <p class="post-meta">
+      <time datetime="{{ page.date | isoDate }}">{{ page.date | readableDate }}</time>
+      {%- set topicTags = tags | topicTags %}
+      {%- if topicTags | length %} · {% for t in topicTags %}<a href="/tips/tag/{{ t | slugify }}/">{{ t }}</a>{% if not loop.last %}, {% endif %}{% endfor %}{% endif %}
+    </p>
+  </header>
+
+  {%- if affiliate %}{% include "partials/disclosure.njk" %}{% endif %}
+
+  {%- if image %}
+  <img class="post-image" src="{{ image }}" alt="{{ imageAlt }}" width="1200" height="800" loading="eager">
+  {%- endif %}
+
+  {{ content | safe }}
+
+  {%- set featured = collections.shops | featuredShops(shops) %}
+  {%- if featured | length %}
+  <section class="featured-shops" aria-labelledby="featured-shops-heading">
+    <h2 id="featured-shops-heading">Shops in this post</h2>
+    <ul class="card-list">
+      {%- for shop in featured %}
+      <li class="card">
+        <h3><a href="{{ shop.url }}">{{ shop.data.title }}</a></h3>
+        {%- if shop.data.location %}<p class="muted">{{ shop.data.location }}</p>{% endif %}
+        {%- if shop.data.summary %}<p>{{ shop.data.summary }}</p>{% endif %}
+      </li>
+      {%- endfor %}
+    </ul>
+  </section>
+  {%- endif %}
+</article>

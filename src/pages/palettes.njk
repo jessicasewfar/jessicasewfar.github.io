@@ -1,0 +1,30 @@
+---
+layout: layouts/base.njk
+title: Palette options
+permalink: /palettes/
+draft: true
+noindex: true
+eleventyExcludeFromCollections: true
+palettes:
+  - { id: a, name: "A: Rosewood & Linen", note: "Warm and cozy. Reads 'handmade' and craft room." }
+  - { id: b, name: "B: Denim & Thread", note: "Clean and trustworthy, with a gold thread accent. A little more 'brand'." }
+  - { id: c, name: "C: Sage Studio", note: "Calm, natural and modern, with a terracotta pop." }
+---
+<h1>Palette options</h1>
+<p class="lead">Dev-only page (shows with <code>npm start</code>, never published). Pick one and it becomes the <code>:root</code> palette.</p>
+
+{%- for p in palettes %}
+<section class="palette-preview palette-{{ p.id }}">
+  <h2 style="margin-top:0">{{ p.name }}</h2>
+  <p>{{ p.note }}</p>
+  <ul class="swatches">
+    {%- for v in ["bg", "surface", "text", "muted", "accent", "accent-2", "border"] %}
+    <li><span style="background: var(--color-{{ v }})"></span>{{ v }}</li>
+    {%- endfor %}
+  </ul>
+  <h3>How to sew a straight seam</h3>
+  <p>Body text with an <a href="#">example link</a> and <span class="muted">muted text</span>.</p>
+  <aside class="disclosure" role="note"><strong>Heads up:</strong> sample affiliate disclosure.</aside>
+  <p><a class="button" href="#">Start with the tips</a></p>
+</section>
+{%- endfor %}
