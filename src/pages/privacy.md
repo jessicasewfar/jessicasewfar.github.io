@@ -11,6 +11,7 @@ permalink: /privacy/
 
 - **Contact form:** if you send a message, your name, email address and message are delivered to me through Formspree so I can reply. I don't sell or share them.
 - **Analytics:** if enabled, this site uses privacy-friendly, cookie-free analytics that count page views without identifying you.
+- **Videos:** posts with a video embed it from YouTube in privacy-enhanced mode (`youtube-nocookie.com`). YouTube doesn't set tracking cookies until you press play. After that, Google's privacy policy applies.
 - **Affiliate links:** when you click an affiliate link, the shop you visit may set cookies to credit the referral. Their privacy policy applies on their site.
 
 ## Hosting

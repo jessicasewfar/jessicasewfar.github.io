@@ -14,6 +14,10 @@ Built with [Eleventy](https://www.11ty.dev/) and published to GitHub Pages by Gi
 
 Shops and channel links (YouTube, Instagram…) are edited the same way, under **Shops** and **Channel links**. A channel with a blank link is hidden.
 
+**Videos:** upload the video to YouTube, then paste its link into the post's **YouTube video link** field. It plays in the post using YouTube's privacy-enhanced mode. Never upload video files to the site; GitHub Pages isn't built for them.
+
+**Photo galleries:** **Photo galleries → Add an entry**, then add photos one by one, each with a description. Resize photos to about 2000 px wide first. Galleries appear under **Gallery** in the menu.
+
 ## Working locally
 
 Requires Node.js 20 or newer (22 recommended; see `.nvmrc`).
@@ -32,6 +36,7 @@ npm run build      # production build into _site/, drafts excluded
 src/
   posts/        one Markdown file per tip: YYYY-MM-DD-slug.md → /tips/slug/
   shops/        one Markdown file per featured shop → /shops/slug/
+  galleries/    one Markdown file per photo gallery → /gallery/slug/
   pages/        about, contact, find-me, privacy, disclosure, tips & shop indexes
   _data/        site.json (title, URL, Formspree id, analytics), socials.json, navigation.json
   _includes/    layouts and partials (base, page, post, shop, disclosure, socials)

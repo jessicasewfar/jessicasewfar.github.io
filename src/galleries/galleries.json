@@ -1,0 +1,5 @@
+{
+  "layout": "layouts/gallery.njk",
+  "tags": ["galleries"],
+  "permalink": "/gallery/{{ page.fileSlug }}/"
+}

@@ -29,6 +29,9 @@ export default function (eleventyConfig) {
   eleventyConfig.addCollection("shops", (api) =>
     api.getFilteredByGlob("src/shops/*.md").sort((a, b) => a.data.title.localeCompare(b.data.title))
   );
+  eleventyConfig.addCollection("galleries", (api) =>
+    api.getFilteredByGlob("src/galleries/*.md").sort((a, b) => b.date - a.date)
+  );
   eleventyConfig.addCollection("topicList", (api) => {
     const topics = new Set();
     for (const post of api.getFilteredByGlob("src/posts/*.md")) {
@@ -52,6 +55,23 @@ export default function (eleventyConfig) {
   eleventyConfig.addFilter("postsFeaturingShop", (posts, slug) =>
     posts.filter((p) => (p.data.shops || []).map(shopSlug).includes(slug))
   );
+
+  // YouTube video id from a watch, share, shorts or embed URL (or a bare id).
+  // Returns "" for anything else so the template shows nothing rather than a broken embed.
+  eleventyConfig.addFilter("youtubeId", (url) => {
+    if (!url) return "";
+    const s = String(url).trim();
+    if (/^[\w-]{11}$/.test(s)) return s;
+    let u;
+    try { u = new URL(s); } catch { return ""; }
+    const host = u.hostname.replace(/^www\./, "").replace(/^m\./, "");
+    let id = "";
+    if (host === "youtu.be") id = u.pathname.slice(1);
+    else if (host === "youtube.com" || host === "youtube-nocookie.com") {
+      id = u.searchParams.get("v") || (u.pathname.match(/^\/(?:embed|shorts|live)\/([\w-]{11})/) || [])[1] || "";
+    }
+    return /^[\w-]{11}$/.test(id) ? id : "";
+  });
 
   // Atom feed of the newest posts at /feed.xml.
   eleventyConfig.addPlugin(feedPlugin, {
