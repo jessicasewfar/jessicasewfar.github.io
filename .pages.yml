@@ -52,8 +52,55 @@ content:
       - name: imageAlt
         label: Image description (for screen readers)
         type: string
+      - name: video
+        label: YouTube video link (optional)
+        type: string
+        description: Paste the YouTube link. It plays in the post using YouTube's privacy-enhanced mode. Upload videos to YouTube, never here.
       - name: body
         label: Post
+        type: rich-text
+
+  - name: galleries
+    label: Photo galleries
+    type: collection
+    path: src/galleries
+    exclude: [galleries.json]
+    filename: "{year}-{month}-{day}-{primary}.md"
+    view:
+      fields: [title, draft]
+      primary: title
+    fields:
+      - name: title
+        label: Gallery title
+        type: string
+        required: true
+      - name: description
+        label: Short summary
+        type: text
+        options: { maxlength: 160 }
+      - name: draft
+        label: Draft (hidden from the live site)
+        type: boolean
+        default: true
+      - name: photos
+        label: Photos
+        type: object
+        list: true
+        description: Resize photos to about 2000 pixels wide before uploading. Large phone photos make the site slow.
+        fields:
+          - name: image
+            label: Photo
+            type: image
+            required: true
+          - name: alt
+            label: Photo description (for screen readers)
+            type: string
+            required: true
+          - name: caption
+            label: Caption (optional)
+            type: string
+      - name: body
+        label: Introduction (optional)
         type: rich-text
 
   - name: shops

@@ -1,0 +1,23 @@
+---
+layout: layouts/base.njk
+---
+<article class="gallery">
+  <header class="post-header prose">
+    {%- if draft %}<p class="draft-badge">Draft: not visible on the live site</p>{% endif %}
+    <h1>{{ title }}</h1>
+    <p class="post-meta"><time datetime="{{ page.date | isoDate }}">{{ page.date | readableDate }}</time></p>
+  </header>
+  {%- if content | trim %}<div class="prose">{{ content | safe }}</div>{% endif %}
+  {%- if photos | length %}
+  <ul class="photo-grid">
+    {%- for photo in photos %}
+    <li>
+      <figure>
+        <a href="{{ photo.image }}"><img src="{{ photo.image }}" alt="{{ photo.alt }}" loading="lazy"></a>
+        {%- if photo.caption %}<figcaption>{{ photo.caption }}</figcaption>{% endif %}
+      </figure>
+    </li>
+    {%- endfor %}
+  </ul>
+  {%- endif %}
+</article>

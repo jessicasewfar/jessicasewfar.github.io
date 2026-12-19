@@ -18,6 +18,9 @@ layout: layouts/base.njk
   <img class="post-image" src="{{ image }}" alt="{{ imageAlt }}" width="1200" height="800" loading="eager">
   {%- endif %}
 
+  {%- set ytId = video | youtubeId %}
+  {%- if ytId %}{% include "partials/video.njk" %}{% endif %}
+
   {{ content | safe }}
 
   {%- set featured = collections.shops | featuredShops(shops) %}

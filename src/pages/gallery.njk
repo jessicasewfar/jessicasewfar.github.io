@@ -1,0 +1,22 @@
+---
+layout: layouts/base.njk
+title: Gallery
+description: Photos of finished projects and works in progress.
+permalink: /gallery/
+---
+<h1>Gallery</h1>
+<p class="lead">Finished projects and works in progress.</p>
+{%- if collections.galleries | length %}
+<ul class="card-list">
+  {%- for g in collections.galleries %}
+  <li class="card">
+    {%- set cover = g.data.photos[0] if g.data.photos else null %}
+    {%- if cover %}<a href="{{ g.url }}"><img class="card-cover" src="{{ cover.image }}" alt="" loading="lazy"></a>{% endif %}
+    <h2 class="h3"><a href="{{ g.url }}">{{ g.data.title }}</a></h2>
+    {%- if g.data.description %}<p>{{ g.data.description }}</p>{% endif %}
+  </li>
+  {%- endfor %}
+</ul>
+{%- else %}
+<p>The first photos are on their way.</p>
+{%- endif %}
