@@ -1,0 +1,19 @@
+---
+layout: layouts/base.njk
+title: Sewing tips
+description: Every sewing tip and trick on the site, newest first.
+permalink: /tips/
+---
+<h1>Sewing tips</h1>
+{%- if collections.topicList | length %}
+<p class="tag-list">Browse by topic:
+  {%- for t in collections.topicList %} <a href="/tips/tag/{{ t | slugify }}/">{{ t }}</a>{% if not loop.last %} ·{% endif %}{% endfor %}
+</p>
+{%- endif %}
+<ul class="post-list">
+  {%- for post in collections.posts | reverse %}
+  <li><a href="{{ post.url }}">{{ post.data.title }}</a> <time class="muted" datetime="{{ post.date | isoDate }}">{{ post.date | readableDate }}</time></li>
+  {%- else %}
+  <li>No tips yet.</li>
+  {%- endfor %}
+</ul>

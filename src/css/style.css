@@ -1,0 +1,138 @@
+/* ==========================================================================
+   Jessica Sewfar: site styles
+   Brand colours live in the custom properties below. To switch palettes,
+   copy one of the .palette-* blocks into :root.
+   ========================================================================== */
+
+:root,
+.palette-a { /* A: Rosewood & Linen (current default) */
+  --color-bg: #fbf7f2;
+  --color-surface: #ffffff;
+  --color-text: #2b2326;
+  --color-muted: #6b5f63;
+  --color-accent: #a3445c;
+  --color-accent-contrast: #ffffff;
+  --color-accent-2: #5f7f6a;
+  --color-border: #e8ddd3;
+}
+.palette-b { /* B: Denim & Thread */
+  --color-bg: #f6f8fa;
+  --color-surface: #ffffff;
+  --color-text: #1f2a37;
+  --color-muted: #5a6675;
+  --color-accent: #2f5d8a;
+  --color-accent-contrast: #ffffff;
+  --color-accent-2: #9a6614;
+  --color-border: #dbe2ea;
+}
+.palette-c { /* C: Sage Studio */
+  --color-bg: #f7f8f3;
+  --color-surface: #ffffff;
+  --color-text: #263028;
+  --color-muted: #5d665e;
+  --color-accent: #4d6b42;
+  --color-accent-contrast: #ffffff;
+  --color-accent-2: #a9533a;
+  --color-border: #dfe3d6;
+}
+
+:root {
+  --font-heading: Georgia, "Iowan Old Style", "Palatino Linotype", serif;
+  --font-body: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --measure: 42rem;
+  --wide: 68rem;
+  --radius: 0.75rem;
+  --space: clamp(1rem, 2.5vw, 1.5rem);
+}
+
+/* ---------- Base ---------- */
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--color-bg);
+  color: var(--color-text);
+  font: 1.0625rem/1.65 var(--font-body);
+}
+img { max-width: 100%; height: auto; display: block; border-radius: var(--radius); }
+h1, h2, h3, .h3 { font-family: var(--font-heading); line-height: 1.2; font-weight: 600; }
+h1 { font-size: clamp(2rem, 5vw, 2.75rem); margin: 0 0 0.5em; }
+h2 { font-size: clamp(1.5rem, 3.5vw, 1.9rem); margin: 1.75em 0 0.5em; }
+h3, .h3 { font-size: 1.25rem; margin: 0 0 0.35em; }
+a { color: var(--color-accent); text-underline-offset: 0.15em; }
+a:hover { text-decoration-thickness: 2px; }
+:focus-visible { outline: 3px solid var(--color-accent); outline-offset: 3px; border-radius: 2px; }
+
+.wrap { width: min(100% - 2 * var(--space), var(--wide)); margin-inline: auto; }
+.prose { max-width: var(--measure); }
+.lead { font-size: 1.2rem; color: var(--color-muted); }
+.muted { color: var(--color-muted); }
+
+.skip-link { position: absolute; left: -999px; top: 0.5rem; background: var(--color-surface); padding: 0.5rem 1rem; z-index: 10; }
+.skip-link:focus { left: 0.5rem; }
+.visually-hidden { position: absolute !important; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+/* ---------- Header / nav ---------- */
+.site-header { border-bottom: 1px solid var(--color-border); background: var(--color-surface); }
+.header-inner { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.5rem 1.5rem; padding-block: 1rem; }
+.logo { font-family: var(--font-heading); font-size: 1.5rem; font-weight: 700; color: var(--color-text); text-decoration: none; }
+.logo span { color: var(--color-accent); }
+.nav { display: flex; flex-wrap: wrap; gap: 0.25rem 1.25rem; list-style: none; margin: 0; padding: 0; }
+.nav a { color: var(--color-text); text-decoration: none; padding-block: 0.25rem; border-bottom: 2px solid transparent; }
+.nav a:hover, .nav a[aria-current="page"] { border-bottom-color: var(--color-accent); }
+
+main { padding-block: clamp(2rem, 6vw, 3.5rem); }
+
+/* ---------- Components ---------- */
+.hero { padding-block: 1rem 2rem; max-width: 46rem; }
+.button {
+  display: inline-block; padding: 0.7rem 1.3rem; border: 0; border-radius: 999px;
+  background: var(--color-accent); color: var(--color-accent-contrast);
+  font: inherit; font-weight: 600; text-decoration: none; cursor: pointer;
+}
+.button:hover { filter: brightness(1.08); }
+
+.card-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(16rem, 1fr)); gap: var(--space); list-style: none; padding: 0; }
+.card { background: var(--color-surface); border: 1px solid var(--color-border); border-radius: var(--radius); padding: 1.25rem; }
+.card p { margin: 0.25rem 0 0; }
+.card h3 a, .card .h3 a { color: var(--color-text); text-decoration: none; }
+.card h3 a:hover, .card .h3 a:hover { color: var(--color-accent); }
+
+.post-list { list-style: none; padding: 0; }
+.post-list li { padding-block: 0.6rem; border-bottom: 1px solid var(--color-border); }
+.post-list time { display: block; font-size: 0.9rem; }
+
+.post-meta { color: var(--color-muted); font-size: 0.95rem; }
+.post-image { margin-block: 1.5rem; }
+.draft-badge { display: inline-block; background: #fff3cd; color: #5c4400; padding: 0.2rem 0.7rem; border-radius: 999px; font-size: 0.85rem; font-weight: 600; }
+
+.disclosure {
+  background: var(--color-surface); border-left: 4px solid var(--color-accent-2);
+  padding: 0.75rem 1rem; margin-block: 1.25rem; font-size: 0.95rem; border-radius: 0 var(--radius) var(--radius) 0;
+}
+.featured-shops { margin-top: 2.5rem; }
+
+.socials { display: flex; flex-wrap: wrap; gap: 0.5rem; list-style: none; padding: 0; margin: 0 0 1rem; }
+.socials a { display: inline-block; padding: 0.35rem 0.9rem; border: 1px solid var(--color-border); border-radius: 999px; color: var(--color-text); text-decoration: none; background: var(--color-surface); }
+.socials a:hover { border-color: var(--color-accent); color: var(--color-accent); }
+.socials-large a { padding: 0.6rem 1.2rem; font-weight: 600; }
+
+.contact-form { display: grid; gap: 0.4rem; max-width: 32rem; }
+.contact-form input, .contact-form textarea {
+  font: inherit; padding: 0.6rem 0.75rem; border: 1px solid var(--color-border); border-radius: 0.5rem; background: var(--color-surface); color: var(--color-text);
+  margin-bottom: 0.75rem;
+}
+.contact-form button { justify-self: start; }
+
+/* ---------- Footer ---------- */
+.site-footer { border-top: 1px solid var(--color-border); padding-block: 2rem; color: var(--color-muted); font-size: 0.95rem; }
+.site-footer p { margin: 0.25rem 0; }
+.footer-links a { color: var(--color-muted); }
+
+/* ---------- Palette preview page (dev only) ---------- */
+.palette-preview { background: var(--color-bg); color: var(--color-text); border: 1px solid var(--color-border); border-radius: var(--radius); padding: 1.5rem; margin-bottom: 2rem; }
+.swatches { display: flex; flex-wrap: wrap; gap: 0.5rem; list-style: none; padding: 0; }
+.swatches li { width: 6.5rem; font-size: 0.8rem; }
+.swatches span { display: block; height: 3rem; border-radius: 0.5rem; border: 1px solid rgba(0,0,0,.1); margin-bottom: 0.25rem; }
+
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; } }

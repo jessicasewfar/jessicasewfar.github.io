@@ -1,0 +1,9 @@
+{#- Renders only the channels that have a URL filled in (src/_data/socials.json). -#}
+{%- set active = socials | selectattr("url") -%}
+{%- if active | length %}
+<ul class="socials{% if socialsClass %} {{ socialsClass }}{% endif %}" aria-label="Jessica's channels">
+  {%- for s in active %}
+  <li><a href="{{ s.url }}" rel="me noopener" target="_blank">{{ s.name }}</a></li>
+  {%- endfor %}
+</ul>
+{%- endif %}

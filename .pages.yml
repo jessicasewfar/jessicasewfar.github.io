@@ -1,0 +1,111 @@
+# Pages CMS configuration: https://pagescms.org/docs/configuration/
+# Gives Jessica a browser editor for posts, shops and channel links.
+media:
+  input: src/img/uploads
+  output: /img/uploads
+
+content:
+  - name: posts
+    label: Sewing tips
+    type: collection
+    path: src/posts
+    exclude: [posts.json]
+    filename: "{year}-{month}-{day}-{primary}.md"
+    view:
+      fields: [title, draft]
+      primary: title
+      sort: [title]
+      search: [title, tags]
+    fields:
+      - name: title
+        label: Title
+        type: string
+        required: true
+        options: { maxlength: 100 }
+      - name: description
+        label: Short summary (shown in search results and link previews)
+        type: text
+        options: { maxlength: 160 }
+      - name: draft
+        label: Draft (hidden from the live site)
+        type: boolean
+        default: true
+      - name: tags
+        label: Topics
+        type: string
+        list: true
+        description: Lowercase words such as getting-started, tools, hemming.
+      - name: shops
+        label: Shops featured in this post
+        type: reference
+        options:
+          collection: shops
+          multiple: true
+      - name: affiliate
+        label: This post contains affiliate links
+        type: boolean
+        default: false
+        description: Turn on whenever the post has an affiliate link. It adds the required disclosure at the top.
+      - name: image
+        label: Main image
+        type: image
+      - name: imageAlt
+        label: Image description (for screen readers)
+        type: string
+      - name: body
+        label: Post
+        type: rich-text
+
+  - name: shops
+    label: Shops
+    type: collection
+    path: src/shops
+    exclude: [shops.json]
+    filename: "{primary}.md"
+    view:
+      fields: [title, location, draft]
+      primary: title
+    fields:
+      - name: title
+        label: Shop name
+        type: string
+        required: true
+      - name: summary
+        label: One-line summary
+        type: string
+      - name: location
+        label: Location (or "Online")
+        type: string
+      - name: website
+        label: Website
+        type: string
+      - name: affiliate
+        label: Website link is an affiliate link
+        type: boolean
+        default: false
+      - name: draft
+        label: Draft (hidden from the live site)
+        type: boolean
+        default: true
+      - name: image
+        label: Image
+        type: image
+      - name: imageAlt
+        label: Image description
+        type: string
+      - name: body
+        label: Write-up
+        type: rich-text
+
+  - name: socials
+    label: Channel links
+    type: file
+    path: src/_data/socials.json
+    list: true
+    fields:
+      - name: name
+        label: Channel
+        type: string
+      - name: url
+        label: Link (leave blank to hide)
+        type: string

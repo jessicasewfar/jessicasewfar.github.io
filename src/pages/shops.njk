@@ -1,0 +1,21 @@
+---
+layout: layouts/base.njk
+title: Shops
+description: Fabric stores, notions shops and makers featured on the site.
+permalink: /shops/
+---
+<h1>Shops I love</h1>
+<p class="lead">Fabric stores, notions shops and makers I've found along the way.</p>
+{%- if collections.shops | length %}
+<ul class="card-list">
+  {%- for shop in collections.shops %}
+  <li class="card">
+    <h2 class="h3"><a href="{{ shop.url }}">{{ shop.data.title }}</a></h2>
+    {%- if shop.data.location %}<p class="muted">{{ shop.data.location }}</p>{% endif %}
+    {%- if shop.data.summary %}<p>{{ shop.data.summary }}</p>{% endif %}
+  </li>
+  {%- endfor %}
+</ul>
+{%- else %}
+<p>The first shop features are on their way.</p>
+{%- endif %}
