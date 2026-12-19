@@ -1,10 +1,10 @@
 ---
 layout: layouts/base.njk
-title: Sewing tips
-description: Every sewing tip and trick on the site, newest first.
+title: Quilting tips
+description: Every quilting tip and trick on the site, newest first.
 permalink: /tips/
 ---
-<h1>Sewing tips</h1>
+<h1>Quilting tips</h1>
 {%- if collections.topicList | length %}
 <p class="tag-list">Browse by topic:
   {%- for t in collections.topicList %} <a href="/tips/tag/{{ t | slugify }}/">{{ t }}</a>{% if not loop.last %} ·{% endif %}{% endfor %}
