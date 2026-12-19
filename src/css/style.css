@@ -1,11 +1,10 @@
 /* ==========================================================================
    Jessica Sewfar: site styles
    Brand colours live in the custom properties below. To switch palettes,
-   copy one of the .palette-* blocks into :root.
+   move the ":root," selector onto that palette block.
    ========================================================================== */
 
-:root,
-.palette-a { /* A: Rosewood & Linen (current default) */
+.palette-a { /* A: Rosewood & Linen */
   --color-bg: #fbf7f2;
   --color-surface: #ffffff;
   --color-text: #2b2326;
@@ -25,7 +24,8 @@
   --color-accent-2: #9a6614;
   --color-border: #dbe2ea;
 }
-.palette-c { /* C: Sage Studio */
+:root,
+.palette-c { /* C: Sage Studio (current default) */
   --color-bg: #f7f8f3;
   --color-surface: #ffffff;
   --color-text: #263028;
