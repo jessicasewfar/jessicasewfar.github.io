@@ -1,4 +1,4 @@
-# jessicasewfar.com
+# Jessica Sew Far
 
 Source for [jessicasewfar.com](https://jessicasewfar.com): sewing tips and tricks for beginners, plus the shops worth knowing about.
 
