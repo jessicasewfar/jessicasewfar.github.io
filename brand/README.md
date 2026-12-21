@@ -27,6 +27,28 @@ All three share the same idea: quilting (a quilt block or patch), the journey (a
 
 The website on this branch uses Direction 2 so it can be seen in place. Switching direction means swapping the files in `src/img/brand/`.
 
+## Direction 4: Thread Name (Jessica's idea, round 1, 2026-12-21)
+
+Jessica's own logo drafts (Canva and Microsoft Designer, kept in the OneDrive `Logo` folder) all show a spool and a needle joined by thread. Her wish: **her name written in one unbroken thread, from the spool to the needle**. Every letter joins the next: J runs into e, the F crossbar runs into the a, the capital S is drawn by the thread as a cursive S that runs into "ew", and the i has no dot (a loose dot would be a second piece of thread). Status: **for Jessica's review**, nothing final.
+
+Review page: [jessicasewfar.com/logo-review/](https://jessicasewfar.com/logo-review/) (not in the menu, `noindex`, left out of the sitemap). Anyone with the link can see it.
+
+| Concept | File stem | Idea | Best for |
+|---|---|---|---|
+| A1 | `A1_thread-name_flat-spool` | One line, solid spool, loop between "Jessica" and "Sew", tagline "Let's see how far we sew" | Header, YouTube banner, end cards |
+| A2 | `A2_thread-name_line-spool` | A1 with outline spool and needle | Same as A1, lighter feel |
+| A3 | `A3_thread-name_no-tagline` | A1 without tagline | Watermark, phone header |
+| B | `B_stacked` | "Jessica" over "Sew Far", thread sweeps between the lines; tagline "Quilting • Running • Life's Adventures" | Square posts, cards |
+| C / C2 | `C_icon_J-thread` / `_no-text` | Spool, thread drawn as a J, needle | Profile pictures, favicon |
+
+Files: [`../src/img/brand/thread-name/`](../src/img/brand/thread-name/). Each concept has `_transparent` (green, for light backgrounds) and `_transparent-light` (cream and light sage, for dark backgrounds), as SVG (master) and PNG. Cream-background previews are in the OneDrive folder `Logo/Thread name concepts 2026-12-21`.
+
+Colours (sampled from Jessica's Canva logo, slightly different from the site's Sage Studio palette): cream `#F3F0EB`, dark green `#2C4434`, sage `#5A7A60`, thread/name `#4D6E52`, light sage `#A3BBA0`; light version uses cream and `#C9D8C3`.
+
+Type: **Sacramento** (monoline script, so the name reads as one thread) for the name, **Lato** for taglines. Both SIL Open Font License, free for commercial use. Letters are converted to shapes in the files.
+
+If Jessica picks one, the next step is to swap it into `src/img/brand/` (header, favicon, link preview) and decide whether the site palette moves to her Canva greens.
+
 ## Colours
 
 Sage Studio (already the site palette) plus two quilt-block colours.

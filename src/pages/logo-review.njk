@@ -1,0 +1,75 @@
+---
+layout: layouts/base.njk
+title: Logo ideas for Jessica to review
+description: Thread-name logo concepts for Jessica Sew Far, round 1. Not final.
+permalink: /logo-review/
+noindex: true
+eleventyExcludeFromCollections: true
+concepts:
+  - id: A1
+    file: A1_thread-name_flat-spool
+    name: "A1: Thread name, solid spool"
+    note: "Your name written in one thread, from the spool to the needle, with a loop between Jessica and Sew. The spool is the solid style from your Canva logo. Tagline: Let's see how far we sew."
+    use: "Website header, YouTube banner, video end cards"
+  - id: A2
+    file: A2_thread-name_line-spool
+    name: "A2: Thread name, outline spool"
+    note: "Same as A1, but the spool and needle are drawn in outline, like your Designer drafts. Lighter and more hand-drawn."
+    use: "Website header, YouTube banner, video end cards"
+  - id: A3
+    file: A3_thread-name_no-tagline
+    name: "A3: Thread name, no tagline"
+    note: "A1 without the tagline, for places where space is tight."
+    use: "Video watermark, website header on phones, stickers"
+  - id: B
+    file: B_stacked
+    name: "B: Stacked"
+    note: "Jessica on top, Sew Far underneath. After Jessica the thread sweeps down and around to write Sew Far, then goes through the needle. Tagline: Quilting, Running, Life's Adventures."
+    use: "Instagram posts, square graphics, business cards"
+  - id: C
+    file: C_icon_J-thread
+    name: "C: J icon"
+    note: "Small version for profile pictures: the thread comes off the spool, draws a J, and goes through the needle. Builds on your Designer (2) draft."
+    use: "YouTube, Instagram and Facebook profile picture, website icon"
+  - id: C2
+    file: C_icon_J-thread_no-text
+    name: "C2: J icon, no text"
+    note: "C without the name underneath, for very small sizes."
+    use: "Browser tab icon, app icon, watermark corner"
+---
+<h1>Logo ideas: your name in thread</h1>
+<p class="lead">Jessica, these are first drafts built from the logo files you made. Nothing here is final, and this page isn't linked from the site menu.</p>
+
+<section class="card review-intro">
+  <h2 style="margin-top:0">What I took from your files</h2>
+  <ul>
+    <li><strong>The idea:</strong> your name written in one unbroken thread that comes off a spool and ends at a needle. Every letter joins the next, so the i has no dot. A loose dot would need a second piece of thread.</li>
+    <li><strong>Colours:</strong> cream with dark green and sage, matched to your Canva logo.</li>
+    <li><strong>Lettering:</strong> a flowing script like your Designer drafts. The font is <em>Sacramento</em>. Every stroke is the same thickness, so the name reads as one thread. It's free for commercial use.</li>
+    <li><strong>Little details from your drafts:</strong> a loop in the thread and the thread forming a J.</li>
+  </ul>
+  <h2>How to give feedback</h2>
+  <p>Tell Eric the letter of the one you like (A1, A2, A3, B or C), plus anything you'd change: the font, the tagline, which way the needle points, the colours, the loop, or whether you'd like a dot on the i. You can pick more than one. For example, A3 for the website and C for profile pictures.</p>
+</section>
+
+{%- for c in concepts %}
+<section class="logo-concept" id="{{ c.id }}">
+  <h2>{{ c.name }}</h2>
+  <p>{{ c.note }}</p>
+  <p class="muted"><strong>Good for:</strong> {{ c.use }}</p>
+  <div class="logo-stage logo-stage-light">
+    <img src="/img/brand/thread-name/{{ c.file }}_transparent.svg" alt="{{ c.name }} on a light background" loading="lazy">
+  </div>
+  <div class="logo-stage logo-stage-dark">
+    <img src="/img/brand/thread-name/{{ c.file }}_transparent-light.svg" alt="{{ c.name }}, light version on a dark background" loading="lazy">
+  </div>
+  <p class="logo-downloads">Transparent downloads:
+    <a href="/img/brand/thread-name/{{ c.file }}_transparent.png" download>PNG (green)</a> ·
+    <a href="/img/brand/thread-name/{{ c.file }}_transparent-light.png" download>PNG (light, for dark backgrounds)</a> ·
+    <a href="/img/brand/thread-name/{{ c.file }}_transparent.svg" download>SVG (green)</a> ·
+    <a href="/img/brand/thread-name/{{ c.file }}_transparent-light.svg" download>SVG (light)</a>
+  </p>
+</section>
+{%- endfor %}
+
+<p class="muted">PNG works in Canva, CapCut and anywhere else you'd use a picture. SVG is the master file and stays sharp at any size.</p>
