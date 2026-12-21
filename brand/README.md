@@ -51,6 +51,8 @@ Type: **Sacramento** (monoline script, so the name reads as one thread) for the 
 
 **Spool and needle line art (2026-12-21):** a separate, text-free concept from Eric's brief. It's a forest-green outline spool, one sage thread in a single curve through the eye of a slender needle that points down, on warm ivory `#F8F4EA`, with no fills and no lettering. The files are `spool-needle_line-art` (`_transparent`, `_transparent-light`). A square 1080 px version is in the OneDrive folder `Logo/Spool and needle line art 2026-12-21`. It's shown on the review page between round 2 and round 1.
 
+**Spool and needle, continuous line v2 (2026-12-21):** redrawn after Eric's feedback that the spool should be more artistic, organic and flowing, like continuous-line art. The spool is one hand-drawn line with soft flanges and a gently waisted barrel; three thin wrap lines suggest the thread; the sage thread starts as the top wrap and curves through the needle's eye. Same colours. Files: `spool-needle_continuous-line` (`_transparent`, `_transparent-light`); square and ivory versions are in OneDrive `Logo/Spool and needle line art v2 2026-12-21`. Shown first in the line-art section, with v1 below it for comparison.
+
 If Jessica confirms, the next step is to swap it into `src/img/brand/` (header, favicon, link preview) and decide whether the site palette moves to her Canva greens.
 
 ## Colours
