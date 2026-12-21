@@ -89,3 +89,7 @@ Both are free under the SIL Open Font License ([licence](FONT-LICENSE-OFL.txt)).
 - Leave space around the logo at least the height of the "J".
 - Don't recolour, stretch or add effects to the logo. On dark photos use the badge, which carries its own background.
 - Keep gold off text.
+
+## Jessica's pick: her Designer draft with the new tagline (2026-12-21)
+
+Jessica chose her own draft `Logo/Designer (1).png` (script name, line spool, sage thread with one loop, needle). It was traced to vector (potrace) from a copy; the original file is unchanged. The tagline "Let's see how far we sew!" was replaced with "One Stitch, One Mile, One Adventure at a Time" in Lato Italic. Colours sampled from her image: dark green `#1E2A18`, sage `#818D6D`, tagline `#515449`, cream `#F7F3EE`. Files: `jessica-sew-far_spool-needle` and `_no-tagline` (`_transparent`, `_transparent-light`); square and cream versions are in OneDrive `Logo/Jessica pick new tagline 2026-12-21`. Shown first on `/logo-review/`. It started as an AI image, so redraw it by a designer before any trademark filing.

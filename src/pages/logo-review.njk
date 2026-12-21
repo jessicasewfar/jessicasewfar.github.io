@@ -5,6 +5,17 @@ description: Thread-name logo concepts for Jessica Sew Far, round 1. Not final.
 permalink: /logo-review/
 noindex: true
 eleventyExcludeFromCollections: true
+pick:
+  - id: jessica-pick
+    file: jessica-sew-far_spool-needle
+    name: "Your pick, with the new tagline"
+    note: "Your own Designer draft, cleaned up as sharp vector artwork so it works at any size. The tagline now reads One Stitch, One Mile, One Adventure at a Time."
+    use: "Website header, YouTube banner, video end cards, business cards"
+  - id: jessica-pick-plain
+    file: jessica-sew-far_spool-needle_no-tagline
+    name: "Your pick, no tagline"
+    note: "The same logo without the tagline, for places where space is tight."
+    use: "Video watermark, website header on phones, stickers"
 round2:
   - id: A2-r2
     file: A2-r2_thread-name_needle-down
@@ -81,6 +92,10 @@ concepts:
   </p>
 </section>
 {%- endmacro %}
+
+<h2 id="your-pick">Your pick: new tagline</h2>
+<p>The one you liked, with the tagline changed to "One Stitch, One Mile, One Adventure at a Time". Square versions for profile pictures are in the OneDrive Logo folder.</p>
+{%- for c in pick %}{{ concept(c) }}{%- endfor %}
 
 <h2>Round 2: your changes to A2</h2>
 <p>What you asked for: A2, with the needle pointing down, and the tagline "One stitch, one mile, one adventure at a time".</p>
