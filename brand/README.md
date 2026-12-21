@@ -47,7 +47,9 @@ Colours (sampled from Jessica's Canva logo, slightly different from the site's S
 
 Type: **Sacramento** (monoline script, so the name reads as one thread) for the name, **Lato** for taglines. Both SIL Open Font License, free for commercial use. Letters are converted to shapes in the files.
 
-If Jessica picks one, the next step is to swap it into `src/img/brand/` (header, favicon, link preview) and decide whether the site palette moves to her Canva greens.
+**Round 2 (2026-12-21):** Jessica picked **A2** ("def not B or C") and asked for the needle to point down and for the tagline "One stitch, one mile, one adventure at a time". The files are `A2-r2_thread-name_needle-down` (with tagline) and `A2-r2_thread-name_needle-down_no-tagline`, and they're shown first on the review page. It's still a draft until she confirms.
+
+If Jessica confirms, the next step is to swap it into `src/img/brand/` (header, favicon, link preview) and decide whether the site palette moves to her Canva greens.
 
 ## Colours
 

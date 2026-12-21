@@ -5,6 +5,17 @@ description: Thread-name logo concepts for Jessica Sew Far, round 1. Not final.
 permalink: /logo-review/
 noindex: true
 eleventyExcludeFromCollections: true
+round2:
+  - id: A2-r2
+    file: A2-r2_thread-name_needle-down
+    name: "A2, round 2: needle pointing down"
+    note: "Your pick, A2, with the needle turned to point down so the thread goes through the eye at the top. The tagline is now One stitch, one mile, one adventure at a time."
+    use: "Website header, YouTube banner, video end cards"
+  - id: A2-r2-plain
+    file: A2-r2_thread-name_needle-down_no-tagline
+    name: "A2, round 2: no tagline"
+    note: "The same logo without the tagline, for places where space is tight."
+    use: "Video watermark, website header on phones, stickers"
 concepts:
   - id: A1
     file: A1_thread-name_flat-spool
@@ -38,23 +49,11 @@ concepts:
     use: "Browser tab icon, app icon, watermark corner"
 ---
 <h1>Logo ideas: your name in thread</h1>
-<p class="lead">Jessica, these are first drafts built from the logo files you made. Nothing here is final, and this page isn't linked from the site menu.</p>
+<p class="lead">Jessica, here's round 2: A2 with your changes. Round 1 is further down for comparison. Nothing is final until you say so, and this page isn't linked from the site menu.</p>
 
-<section class="card review-intro">
-  <h2 style="margin-top:0">What I took from your files</h2>
-  <ul>
-    <li><strong>The idea:</strong> your name written in one unbroken thread that comes off a spool and ends at a needle. Every letter joins the next, so the i has no dot. A loose dot would need a second piece of thread.</li>
-    <li><strong>Colours:</strong> cream with dark green and sage, matched to your Canva logo.</li>
-    <li><strong>Lettering:</strong> a flowing script like your Designer drafts. The font is <em>Sacramento</em>. Every stroke is the same thickness, so the name reads as one thread. It's free for commercial use.</li>
-    <li><strong>Little details from your drafts:</strong> a loop in the thread and the thread forming a J.</li>
-  </ul>
-  <h2>How to give feedback</h2>
-  <p>Tell Eric the letter of the one you like (A1, A2, A3, B or C), plus anything you'd change: the font, the tagline, which way the needle points, the colours, the loop, or whether you'd like a dot on the i. You can pick more than one. For example, A3 for the website and C for profile pictures.</p>
-</section>
-
-{%- for c in concepts %}
+{%- macro concept(c) %}
 <section class="logo-concept" id="{{ c.id }}">
-  <h2>{{ c.name }}</h2>
+  <h3>{{ c.name }}</h3>
   <p>{{ c.note }}</p>
   <p class="muted"><strong>Good for:</strong> {{ c.use }}</p>
   <div class="logo-stage logo-stage-light">
@@ -70,6 +69,26 @@ concepts:
     <a href="/img/brand/thread-name/{{ c.file }}_transparent-light.svg" download>SVG (light)</a>
   </p>
 </section>
-{%- endfor %}
+{%- endmacro %}
+
+<h2>Round 2: your changes to A2</h2>
+<p>What you asked for: A2, with the needle pointing down, and the tagline "One stitch, one mile, one adventure at a time".</p>
+{%- for c in round2 %}{{ concept(c) }}{%- endfor %}
+
+<section class="card review-intro">
+  <h2 style="margin-top:0">What I took from your files</h2>
+  <ul>
+    <li><strong>The idea:</strong> your name written in one unbroken thread that comes off a spool and ends at a needle. Every letter joins the next, so the i has no dot. A loose dot would need a second piece of thread.</li>
+    <li><strong>Colours:</strong> cream with dark green and sage, matched to your Canva logo.</li>
+    <li><strong>Lettering:</strong> a flowing script like your Designer drafts. The font is <em>Sacramento</em>. Every stroke is the same thickness, so the name reads as one thread. It's free for commercial use.</li>
+    <li><strong>Little details from your drafts:</strong> a loop in the thread and the thread forming a J.</li>
+  </ul>
+  <h2>How to give feedback</h2>
+  <p>Tell Eric if round 2 is the one, or what else to change: the font, the size of the needle, the colours, the loop, or whether you'd like a dot on the i. You can pick more than one. For example, A3 for the website and C for profile pictures.</p>
+</section>
+
+<h2 id="round-1">Round 1 (for comparison)</h2>
+<p class="muted">You picked A2 from these and ruled out B and C.</p>
+{%- for c in concepts %}{{ concept(c) }}{%- endfor %}
 
 <p class="muted">PNG works in Canva, CapCut and anywhere else you'd use a picture. SVG is the master file and stays sharp at any size.</p>
