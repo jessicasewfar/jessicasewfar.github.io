@@ -1,0 +1,23 @@
+[
+  {
+    "name": "What I've Learned Sew Far",
+    "tag": "what-ive-learned",
+    "summary": "Beginner quilting tips, one lesson at a time: quarter-inch seams, pressing, choosing fabric."
+  },
+  {
+    "name": "Mistakes I've Made Sew Far",
+    "tag": "mistakes",
+    "summary": "The relatable beginner moments, so you can skip a few of them."
+  },
+  {
+    "name": "The Journey Sew Far Quilt",
+    "tag": "journey-quilt",
+    "summary": "One shop. One block. One memory at a time.",
+    "url": "/journey-quilt/"
+  },
+  {
+    "name": "Miles Sew Far",
+    "tag": "miles-sew-far",
+    "summary": "Running, race weekends and the quilt shops I find along the way."
+  }
+]

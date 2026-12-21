@@ -6,7 +6,7 @@ media:
 
 content:
   - name: posts
-    label: Sewing tips
+    label: Quilting tips
     type: collection
     path: src/posts
     exclude: [posts.json]
@@ -34,7 +34,7 @@ content:
         label: Topics
         type: string
         list: true
-        description: Lowercase words such as getting-started, tools, hemming.
+        description: Lowercase words such as getting-started, tools, seams. Series tags put a post in a series on the home page - what-ive-learned, mistakes, journey-quilt, miles-sew-far.
       - name: shops
         label: Shops featured in this post
         type: reference

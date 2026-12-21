@@ -1,12 +1,30 @@
 ---
 layout: layouts/base.njk
 title: Jessica Sew Far
-description: Quilting tips and tricks for beginners, and the shops worth knowing about.
+description: A beginner quilter and runner sharing quilting tips, quilt shop adventures and the Journey Sew Far Quilt.
 ---
 <section class="hero">
-  <h1>Learn to quilt, one simple stitch at a time.</h1>
-  <p class="lead">{{ site.tagline }}</p>
-  <p><a class="button" href="/tips/">Start with the tips</a></p>
+  <img class="hero-badge" src="/img/brand/logo-badge.svg" alt="" width="160" height="160">
+  <div>
+    <h1>{{ site.signature }}</h1>
+    <p class="lead">Hi, I'm Jessica: a beginner quilter and runner, learning to quilt and finding quilt shops along the way. {{ site.tagline }}</p>
+    <p><a class="button" href="/tips/">Start with the tips</a> <a class="button button-secondary" href="/journey-quilt/">The Journey Sew Far Quilt</a></p>
+  </div>
+</section>
+
+<section aria-labelledby="series-heading">
+  <h2 id="series-heading">Follow the series</h2>
+  <ul class="card-list series-list">
+    {%- for s in series %}
+    {%- set count = collections.posts | withTag(s.tag) | length %}
+    {%- set link = s.url or ("/tips/tag/" + (s.tag | slugify) + "/" if count else "") %}
+    <li class="card series-card">
+      <h3>{% if link %}<a href="{{ link }}">{{ s.name }}</a>{% else %}{{ s.name }}{% endif %}</h3>
+      <p>{{ s.summary }}</p>
+      {%- if not count %}<p class="muted">First episode coming soon.</p>{% endif %}
+    </li>
+    {%- endfor %}
+  </ul>
 </section>
 
 <section aria-labelledby="latest-heading">

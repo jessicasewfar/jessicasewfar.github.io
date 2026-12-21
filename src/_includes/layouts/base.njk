@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   {%- set pageTitle = (title + " | " + site.title) if title and title != site.title else site.title %}
-  {%- set pageDescription = description or site.tagline %}
+  {%- set pageDescription = description or site.description %}
   <title>{{ pageTitle }}</title>
   <meta name="description" content="{{ pageDescription }}">
   <link rel="canonical" href="{{ canonicalUrl }}">
@@ -18,9 +18,13 @@
   {%- if image %}
   <meta property="og:image" content="{{ image | absoluteUrl(site.url) }}">
   <meta name="twitter:card" content="summary_large_image">
+  {%- else %}
+  <meta property="og:image" content="{{ '/img/brand/og-default.png' | absoluteUrl(site.url) }}">
+  <meta property="og:image:alt" content="{{ site.title }}: {{ site.tagline }}">
   {%- endif %}
 
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="alternate" type="application/atom+xml" href="/feed.xml" title="{{ site.title }}">
   <link rel="stylesheet" href="/css/style.css">
   {%- block head %}{% endblock %}
@@ -30,7 +34,7 @@
 
   <header class="site-header">
     <div class="wrap header-inner">
-      <a class="logo" href="/" aria-label="{{ site.title }} home">Jessica <span>Sew Far</span></a>
+      <a class="logo" href="/"><img src="/img/brand/logo-wordmark.svg" alt="{{ site.title }} home" width="208" height="50"></a>
       <nav aria-label="Main">
         <ul class="nav">
           {%- for item in navigation %}

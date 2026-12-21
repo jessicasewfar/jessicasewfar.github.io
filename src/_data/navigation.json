@@ -1,8 +1,9 @@
 [
-  { "label": "Tips",    "url": "/tips/" },
-  { "label": "Gallery", "url": "/gallery/" },
-  { "label": "Shops",   "url": "/shops/" },
-  { "label": "About",   "url": "/about/" },
-  { "label": "Find me", "url": "/find-me/" },
-  { "label": "Contact", "url": "/contact/" }
+  {"label": "Tips", "url": "/tips/"},
+  {"label": "Journey Quilt", "url": "/journey-quilt/"},
+  {"label": "Gallery", "url": "/gallery/"},
+  {"label": "Shops", "url": "/shops/"},
+  {"label": "About", "url": "/about/"},
+  {"label": "Find me", "url": "/find-me/"},
+  {"label": "Contact", "url": "/contact/"}
 ]

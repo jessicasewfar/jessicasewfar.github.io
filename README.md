@@ -7,7 +7,7 @@ Built with [Eleventy](https://www.11ty.dev/) and published to GitHub Pages by Gi
 ## Writing a post (browser, no Git needed)
 
 1. Sign in at [app.pagescms.org](https://app.pagescms.org) and open this repository.
-2. **Sewing tips → Add an entry.** Fill in the title, summary and topics, then write the post.
+2. **Quilting tips → Add an entry.** Fill in the title, summary and topics, then write the post.
 3. Leave **Draft** on while writing. Saving commits the file, but drafts are never published.
 4. Turn **Draft** off and save to publish. The site updates in a minute or two.
 5. If the post has **any** affiliate link, switch on **This post contains affiliate links**. That adds the required disclosure.
