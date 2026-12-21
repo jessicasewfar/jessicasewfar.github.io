@@ -16,6 +16,12 @@ round2:
     name: "A2, round 2: no tagline"
     note: "The same logo without the tagline, for places where space is tight."
     use: "Video watermark, website header on phones, stickers"
+lineart:
+  - id: line-art
+    file: spool-needle_line-art
+    name: "Spool and needle line art (no text)"
+    note: "A new idea from Eric: a quiet, hand-drawn line drawing of a spool and a needle. One sage thread comes off the spool in a single easy curve and goes through the eye of the needle. There are no letters, loops or flourishes, and the needle points down like you asked."
+    use: "Profile pictures, favicon, watermark, stickers, or as a picture next to the name"
 concepts:
   - id: A1
     file: A1_thread-name_flat-spool
@@ -86,6 +92,10 @@ concepts:
   <h2>How to give feedback</h2>
   <p>Tell Eric if round 2 is the one, or what else to change: the font, the size of the needle, the colours, the loop, or whether you'd like a dot on the i. You can pick more than one. For example, A3 for the website and C for profile pictures.</p>
 </section>
+
+<h2 id="line-art">New idea: spool and needle, no text</h2>
+<p>This is a separate idea that sits alongside A2, not instead of it. It could be the picture part of the brand, with A2 as the name.</p>
+{%- for c in lineart %}{{ concept(c) }}{%- endfor %}
 
 <h2 id="round-1">Round 1 (for comparison)</h2>
 <p class="muted">You picked A2 from these and ruled out B and C.</p>
