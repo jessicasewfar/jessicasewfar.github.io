@@ -49,6 +49,8 @@ Type: **Sacramento** (monoline script, so the name reads as one thread) for the 
 
 **Round 2 (2026-12-21):** Jessica picked **A2** ("def not B or C") and asked for the needle to point down and for the tagline "One stitch, one mile, one adventure at a time". The files are `A2-r2_thread-name_needle-down` (with tagline) and `A2-r2_thread-name_needle-down_no-tagline`, and they're shown first on the review page. It's still a draft until she confirms.
 
+**Spool and needle line art (2026-12-21):** a separate, text-free concept from Eric's brief. It's a forest-green outline spool, one sage thread in a single curve through the eye of a slender needle that points down, on warm ivory `#F8F4EA`, with no fills and no lettering. The files are `spool-needle_line-art` (`_transparent`, `_transparent-light`). A square 1080 px version is in the OneDrive folder `Logo/Spool and needle line art 2026-12-21`. It's shown on the review page between round 2 and round 1.
+
 If Jessica confirms, the next step is to swap it into `src/img/brand/` (header, favicon, link preview) and decide whether the site palette moves to her Canva greens.
 
 ## Colours
