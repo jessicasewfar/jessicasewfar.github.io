@@ -1,8 +1,9 @@
 [
-  { "name": "YouTube",   "url": "https://www.youtube.com/@JessicaSewFar" },
-  { "name": "Instagram", "url": "https://www.instagram.com/jessicasewfar/" },
-  { "name": "Facebook",  "url": "https://www.facebook.com/jessicasewfar" },
-  { "name": "TikTok",    "url": "" },
-  { "name": "Pinterest", "url": "" },
-  { "name": "Etsy",      "url": "" }
+  {"name": "YouTube", "url": "https://www.youtube.com/@JessicaSewFar"},
+  {"name": "Instagram", "url": "https://www.instagram.com/jessicasewfar/"},
+  {"name": "Facebook", "url": "https://www.facebook.com/jessicasewfar"},
+  {"name": "Ko-fi", "url": ""},
+  {"name": "TikTok", "url": ""},
+  {"name": "Pinterest", "url": ""},
+  {"name": "Etsy", "url": ""}
 ]

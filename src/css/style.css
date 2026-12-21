@@ -36,6 +36,11 @@
   --color-border: #dfe3d6;
 }
 
+:root { /* Brand extras (see brand/README.md) */
+  --color-gold: #d4a24c;   /* star-block centre; decorative only, fails contrast for text */
+  --color-linen: #efe6d8;  /* star-block background */
+}
+
 :root {
   --font-heading: Georgia, "Iowan Old Style", "Palatino Linotype", serif;
   --font-body: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
@@ -75,8 +80,8 @@ a:hover { text-decoration-thickness: 2px; }
 /* ---------- Header / nav ---------- */
 .site-header { border-bottom: 1px solid var(--color-border); background: var(--color-surface); }
 .header-inner { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.5rem 1.5rem; padding-block: 1rem; }
-.logo { font-family: var(--font-heading); font-size: 1.5rem; font-weight: 700; color: var(--color-text); text-decoration: none; }
-.logo span { color: var(--color-accent); }
+.logo { display: block; line-height: 0; }
+.logo img { height: 50px; width: auto; border-radius: 0; }
 .nav { display: flex; flex-wrap: wrap; gap: 0.25rem 1.25rem; list-style: none; margin: 0; padding: 0; }
 .nav a { color: var(--color-text); text-decoration: none; padding-block: 0.25rem; border-bottom: 2px solid transparent; }
 .nav a:hover, .nav a[aria-current="page"] { border-bottom-color: var(--color-accent); }
@@ -84,17 +89,21 @@ a:hover { text-decoration-thickness: 2px; }
 main { padding-block: clamp(2rem, 6vw, 3.5rem); }
 
 /* ---------- Components ---------- */
-.hero { padding-block: 1rem 2rem; max-width: 46rem; }
+.hero { display: flex; align-items: center; gap: var(--space) calc(var(--space) * 1.5); padding-block: 1rem 2rem; max-width: 56rem; }
+.hero-badge { flex: none; width: 160px; height: 160px; border-radius: 0; }
+@media (max-width: 40rem) { .hero { flex-direction: column; align-items: flex-start; } .hero-badge { width: 120px; height: 120px; } }
 .button {
   display: inline-block; padding: 0.7rem 1.3rem; border: 0; border-radius: 999px;
   background: var(--color-accent); color: var(--color-accent-contrast);
   font: inherit; font-weight: 600; text-decoration: none; cursor: pointer;
 }
 .button:hover { filter: brightness(1.08); }
+.button-secondary { background: transparent; color: var(--color-accent); box-shadow: inset 0 0 0 2px var(--color-accent); }
 
 .card-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(16rem, 1fr)); gap: var(--space); list-style: none; padding: 0; }
 .card { background: var(--color-surface); border: 1px solid var(--color-border); border-radius: var(--radius); padding: 1.25rem; }
 .card p { margin: 0.25rem 0 0; }
+.series-card { border-top: 4px dashed var(--color-accent); }
 .card h3 a, .card .h3 a { color: var(--color-text); text-decoration: none; }
 .card h3 a:hover, .card .h3 a:hover { color: var(--color-accent); }
 
