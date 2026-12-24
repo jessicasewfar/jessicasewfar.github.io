@@ -97,3 +97,5 @@ Jessica chose her own draft `Logo/Designer (1).png` (script name, line spool, sa
 **Version 2 (2026-12-23):** tagline centred between the spool and the needle; the free thread is redrawn as one smooth stroke along her drawing's centreline; the needle is redrawn cleanly with an open eye (thread in front up to the eye, behind after); the name and spool are retraced without grey fringes. Same file names on the site; OneDrive `Logo/Jessica pick v2 2026-12-23` (v1 kept in `Jessica pick new tagline 2026-12-21`).
 
 **Version 3 (2026-12-23):** the wound thread on the spool is redrawn as eight smooth, evenly spaced arcs clipped to the barrel. Everything else is unchanged from v2. OneDrive `Logo/Jessica pick v3 2026-12-23`.
+
+**Version 4 (2026-12-23):** the loose thread now starts as one of the wraps on the front of the spool and flows straight off it, so it's connected to the spool. OneDrive `Logo/Jessica pick v4 2026-12-23`.
