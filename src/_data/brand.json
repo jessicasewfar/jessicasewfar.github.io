@@ -1,0 +1,66 @@
+{
+  "version": "1.0",
+  "updated": "2026-12-23",
+  "status": "Final logo approved on 2026-12-23 (version 4 of Jessica's own design).",
+  "name": "Jessica Sew Far",
+  "nameNote": "Always written \"Sew Far\". Said \"So Far\".",
+  "tagline": "One Stitch, One Mile, One Adventure at a Time",
+  "taglineSentence": "One stitch, one mile, one adventure at a time.",
+  "signature": "Let's see how far we sew!",
+  "colors": [
+    { "name": "Spool Green", "hex": "#1E2A18", "use": "Logo lettering, spool and needle. Main text color.", "text": true },
+    { "name": "Thread Sage", "hex": "#818D6D", "use": "The thread in the logo. Lines, dividers, decoration. Not for text.", "text": false },
+    { "name": "Deep Sage", "hex": "#4D6B42", "use": "Links and buttons on the website. Text on cream or white is fine.", "text": true },
+    { "name": "Tagline Grey-Green", "hex": "#515449", "use": "Tagline and secondary text.", "text": true },
+    { "name": "Cream", "hex": "#F7F3EE", "use": "Background behind the logo and the website.", "text": false },
+    { "name": "Forest", "hex": "#2C4434", "use": "Dark background for the light logo (video cards, banners).", "text": false },
+    { "name": "Light Cream", "hex": "#F3F0EB", "use": "Light logo on dark backgrounds: lettering and spool.", "text": false },
+    { "name": "Light Sage", "hex": "#C9D8C3", "use": "Light logo on dark backgrounds: thread.", "text": false }
+  ],
+  "fonts": [
+    { "role": "Name in the logo", "font": "Hand lettering (part of the artwork)", "note": "Never retype the name in a font to make a logo. Use the logo files." },
+    { "role": "Tagline and graphics text", "font": "Lato Italic / Lato", "note": "Free (SIL Open Font License). Use for thumbnails, video captions, social graphics." },
+    { "role": "Headings on the website and video titles", "font": "Georgia (serif)", "note": "Built into every computer and phone." },
+    { "role": "Body text on the website", "font": "System sans-serif", "note": "The phone's or computer's own font." }
+  ],
+  "logos": [
+    { "id": "logo", "name": "Main logo", "file": "logo", "use": "Website, YouTube banner, video end cards, flyers, business cards." },
+    { "id": "logo-no-tagline", "name": "Logo without tagline", "file": "logo_no-tagline", "use": "Website header, watermark on videos and photos, anywhere small." },
+    { "id": "logo-square", "name": "Square logo", "file": "logo_square", "use": "Square posts and anywhere a square space needs the whole logo." },
+    { "id": "logo-no-tagline-square", "name": "Square logo without tagline", "file": "logo_no-tagline_square", "use": "Square spaces at small sizes." },
+    { "id": "icon", "name": "Spool icon", "file": "icon", "use": "Profile pictures, favicon, app icon, stickers. Use when the full logo would be too small to read." }
+  ],
+  "variants": [
+    { "suffix": "", "name": "Green, transparent", "use": "On cream, white or light photos." },
+    { "suffix": "_light", "name": "Light, transparent", "use": "On dark green or dark photos." },
+    { "suffix": "_cream", "name": "Green on cream", "use": "When the background must be part of the file." }
+  ],
+  "social": [
+    { "file": "social/profile-picture_1080.png", "name": "Profile picture (spool)", "use": "YouTube, Instagram, Facebook, TikTok. Safe for the circle crop." },
+    { "file": "social/profile-picture_full-logo_1080.png", "name": "Profile picture (full logo)", "use": "Square spaces that are not cropped to a circle." },
+    { "file": "social/youtube-banner_2560x1440.png", "name": "YouTube banner", "use": "Channel art. The logo sits in the area every device shows." },
+    { "file": "social/video-end-card_1920x1080.png", "name": "Video end card", "use": "Last frame of videos (add the website address under it)." },
+    { "file": "social/link-preview_1200x630.png", "name": "Link preview", "use": "Shown when a page link is shared (already set up on the website)." },
+    { "file": "social/watermark_green_1200.png", "name": "Watermark (green)", "use": "Corner of light videos and photos, about 15% of the width." },
+    { "file": "social/watermark_light_1200.png", "name": "Watermark (light)", "use": "Corner of dark videos and photos." }
+  ],
+  "rules": [
+    "Leave clear space around the logo at least half the height of the spool.",
+    "Smallest sizes: main logo 240 px (2 in) wide, logo without tagline 160 px (1.25 in) wide, spool icon 32 px.",
+    "Use the green logo on light backgrounds and the light logo on dark ones. On busy photos, put it on a cream or forest panel.",
+    "Don't stretch, rotate, outline, add shadows or recolor the logo outside the colors on this page.",
+    "Don't retype \"Jessica Sew Far\" in a script font to fake the logo; use the files.",
+    "Thread Sage is for lines and decoration, not for text (too light to read).",
+    "Write the tagline in title case inside graphics (One Stitch, One Mile, One Adventure at a Time) and in sentence case in running text."
+  ],
+  "voice": [
+    "Friendly, encouraging and honest: a beginner sharing what she's learning, mistakes included.",
+    "Talk to beginners. Explain sewing terms the first time.",
+    "Use \"Sew Far\" wordplay lightly: in series names and sign-offs, not in every sentence.",
+    "Sign-off: Let's see how far we sew!"
+  ],
+  "notes": [
+    "The logo began as Jessica's own Microsoft Designer draft, redrawn as vector art. AI-generated art generally can't be registered for copyright, so have a designer redraw it before any trademark filing.",
+    "Artwork source and generator scripts: Claude project files logo/tools/jessica-pick/. Masters: OneDrive Logo/Jessica Sew Far logo final 2026-12-23."
+  ]
+}

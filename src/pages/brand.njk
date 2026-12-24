@@ -1,0 +1,90 @@
+---
+layout: layouts/base.njk
+title: Brand guide
+description: "The Jessica Sew Far brand guide: logos, colors, fonts and how to use them."
+permalink: /brand/
+noindex: true
+eleventyExcludeFromCollections: true
+---
+{%- set kit = "/img/brand/kit/" %}
+<h1>Jessica Sew Far brand guide</h1>
+<p class="lead">Everything needed to make something look like Jessica Sew Far: the logo files, colors, fonts and a few simple rules. Version {{ brand.version }}, updated {{ brand.updated }}.</p>
+
+<nav aria-label="On this page" class="card">
+  <p style="margin:0"><a href="#logos">Logos</a> · <a href="#social">Ready-made sizes</a> · <a href="#colors">Colors</a> · <a href="#fonts">Fonts</a> · <a href="#rules">Rules</a> · <a href="#voice">Voice</a></p>
+</nav>
+
+<h2>The essentials</h2>
+<table class="brand-table">
+  <tr><th scope="row">Name</th><td>{{ brand.name }} <span class="muted">({{ brand.nameNote }})</span></td></tr>
+  <tr><th scope="row">Tagline</th><td>{{ brand.tagline }}</td></tr>
+  <tr><th scope="row">Sign-off</th><td>{{ brand.signature }}</td></tr>
+</table>
+
+<h2 id="logos">Logos</h2>
+<p>Each logo comes in three versions: {% for v in brand.variants %}<strong>{{ v.name }}</strong> ({{ v.use | lower }}){% if not loop.last %}, {% endif %}{% endfor %}. SVG files stay sharp at any size; PNG files are for apps that don't take SVG.</p>
+{%- for l in brand.logos %}
+<section class="logo-concept" id="{{ l.id }}">
+  <h3>{{ l.name }}</h3>
+  <p class="muted"><strong>Use for:</strong> {{ l.use }}</p>
+  <div class="logo-stage logo-stage-light"><img src="{{ kit }}svg/{{ l.file }}.svg" alt="{{ l.name }}, green" loading="lazy"></div>
+  <div class="logo-stage logo-stage-dark"><img src="{{ kit }}svg/{{ l.file }}_light.svg" alt="{{ l.name }}, light version" loading="lazy"></div>
+  <p class="logo-downloads">Download:
+    {%- for v in brand.variants %}
+    {{ v.name }} <a href="{{ kit }}svg/{{ l.file }}{{ v.suffix }}.svg" download>SVG</a> / <a href="{{ kit }}png/{{ l.file }}{{ v.suffix }}.png" download>PNG</a>{% if not loop.last %} ·{% endif %}
+    {%- endfor %}
+  </p>
+</section>
+{%- endfor %}
+
+<h2 id="social">Ready-made sizes</h2>
+<ul class="brand-grid">
+  {%- for s in brand.social %}
+  <li class="card">
+    <img src="{{ kit }}{{ s.file }}" alt="{{ s.name }}" loading="lazy" style="background: {{ '#2c4434' if 'light' in s.file else '#f3f0eb' }}">
+    <h3 style="margin-bottom:0.25rem"><a href="{{ kit }}{{ s.file }}" download>{{ s.name }}</a></h3>
+    <p class="muted" style="margin:0">{{ s.use }}</p>
+  </li>
+  {%- endfor %}
+</ul>
+
+<h2 id="colors">Colors</h2>
+<table class="brand-table">
+  <thead><tr><th>Color</th><th>Hex</th><th>Use</th><th>Text?</th></tr></thead>
+  <tbody>
+  {%- for c in brand.colors %}
+  <tr>
+    <td><div class="brand-swatch"><span style="background: {{ c.hex }}"></span>{{ c.name }}</div></td>
+    <td><code>{{ c.hex }}</code></td>
+    <td>{{ c.use }}</td>
+    <td>{{ "Yes" if c.text else "No" }}</td>
+  </tr>
+  {%- endfor %}
+  </tbody>
+</table>
+
+<h2 id="fonts">Fonts</h2>
+<table class="brand-table">
+  <thead><tr><th>Where</th><th>Font</th><th>Note</th></tr></thead>
+  <tbody>
+  {%- for f in brand.fonts %}
+  <tr><td>{{ f.role }}</td><td>{{ f.font }}</td><td>{{ f.note }}</td></tr>
+  {%- endfor %}
+  </tbody>
+</table>
+
+<h2 id="rules">Rules</h2>
+<ul>
+  {%- for r in brand.rules %}<li>{{ r }}</li>{%- endfor %}
+</ul>
+
+<h2 id="voice">Voice</h2>
+<ul>
+  {%- for v in brand.voice %}<li>{{ v }}</li>{%- endfor %}
+</ul>
+
+<h2>Notes</h2>
+<ul class="muted">
+  {%- for n in brand.notes %}<li>{{ n }}</li>{%- endfor %}
+</ul>
+<p class="muted">This page reads from <code>src/_data/brand.json</code> in the website repository. Change the brand there and this page, and anything built from it, follows.</p>

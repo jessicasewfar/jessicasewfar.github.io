@@ -1,6 +1,19 @@
 # Jessica Sew Far brand kit
 
-Status: **proposal**. Built from Jessica's Brand HQ notebook (December 2026). Nothing here is final until Jessica picks a direction.
+Status: **FINAL logo chosen 2026-12-23**. It is version 4 of Jessica's own design: the spool, her name, the thread with a loop, the needle, and the tagline "One Stitch, One Mile, One Adventure at a Time".
+
+- **Brand guide (start here):** [jessicasewfar.com/brand/](https://jessicasewfar.com/brand/). It's `noindex`, not in the menu, and has every logo with downloads, colors, fonts, rules and voice.
+- **Source of truth for tools and AI:** [`src/_data/brand.json`](../src/_data/brand.json). The brand page is built from it, so change the brand there.
+- **Files:** [`src/img/brand/kit/`](../src/img/brand/kit/).
+  - `svg/` and `png/`: `logo`, `logo_no-tagline`, `logo_square`, `logo_no-tagline_square` and `icon`, each in green, `_light` and `_cream`.
+  - `social/`: profile picture, YouTube banner, end card, link preview and watermarks.
+- **On the site:**
+  - The header uses `logo_no-tagline`, and the home page uses `icon`.
+  - The favicon, `apple-touch-icon.png` and the link preview `og-default.png` come from the kit.
+  - The site palette is now **D: Thread & Spool**, which matches the logo.
+- **Masters:** the OneDrive folder `Logo/Jessica Sew Far logo final 2026-12-23`. The generator scripts are in Claude project files `logo/tools/jessica-pick/`.
+
+Everything below is the **history** of how the brand was chosen: the earlier directions, palettes and rounds. It's kept for reference and isn't current.
 
 ## The brand in one place
 
@@ -93,3 +106,9 @@ Both are free under the SIL Open Font License ([licence](FONT-LICENSE-OFL.txt)).
 ## Jessica's pick: her Designer draft with the new tagline (2026-12-21)
 
 Jessica chose her own draft `Logo/Designer (1).png` (script name, line spool, sage thread with one loop, needle). It was traced to vector (potrace) from a copy; the original file is unchanged. The tagline "Let's see how far we sew!" was replaced with "One Stitch, One Mile, One Adventure at a Time" in Lato Italic. Colours sampled from her image: dark green `#1E2A18`, sage `#818D6D`, tagline `#515449`, cream `#F7F3EE`. Files: `jessica-sew-far_spool-needle` and `_no-tagline` (`_transparent`, `_transparent-light`); square and cream versions are in OneDrive `Logo/Jessica pick new tagline 2026-12-21`. Shown first on `/logo-review/`. It started as an AI image, so redraw it by a designer before any trademark filing.
+
+**Version 2 (2026-12-23):** tagline centred between the spool and the needle; the free thread is redrawn as one smooth stroke along her drawing's centreline; the needle is redrawn cleanly with an open eye (thread in front up to the eye, behind after); the name and spool are retraced without grey fringes. Same file names on the site; OneDrive `Logo/Jessica pick v2 2026-12-23` (v1 kept in `Jessica pick new tagline 2026-12-21`).
+
+**Version 3 (2026-12-23):** the wound thread on the spool is redrawn as eight smooth, evenly spaced arcs clipped to the barrel. Everything else is unchanged from v2. OneDrive `Logo/Jessica pick v3 2026-12-23`.
+
+**Version 4 (2026-12-23):** the loose thread now starts as one of the wraps on the front of the spool and flows straight off it, so it's connected to the spool. OneDrive `Logo/Jessica pick v4 2026-12-23`.
