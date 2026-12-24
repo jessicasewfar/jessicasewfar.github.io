@@ -24,8 +24,7 @@
   --color-accent-2: #9a6614;
   --color-border: #dbe2ea;
 }
-:root,
-.palette-c { /* C: Sage Studio (current default) */
+.palette-c { /* C: Sage Studio (default until the final logo, 2026-12-23) */
   --color-bg: #f7f8f3;
   --color-surface: #ffffff;
   --color-text: #263028;
@@ -34,6 +33,18 @@
   --color-accent-contrast: #ffffff;
   --color-accent-2: #a9533a;
   --color-border: #dfe3d6;
+}
+
+:root,
+.palette-d { /* D: Thread & Spool (current default, matches the final logo; see /brand/) */
+  --color-bg: #f7f3ee;       /* logo cream */
+  --color-surface: #ffffff;
+  --color-text: #1e2a18;     /* logo dark green */
+  --color-muted: #515449;    /* tagline grey-green */
+  --color-accent: #4d6b42;   /* deep sage: links and buttons (passes contrast on cream and white) */
+  --color-accent-contrast: #ffffff;
+  --color-accent-2: #818d6d; /* thread sage: lines and decoration only, not for text */
+  --color-border: #e4dfd5;
 }
 
 :root { /* Brand extras (see brand/README.md) */
@@ -81,7 +92,8 @@ a:hover { text-decoration-thickness: 2px; }
 .site-header { border-bottom: 1px solid var(--color-border); background: var(--color-surface); }
 .header-inner { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.5rem 1.5rem; padding-block: 1rem; }
 .logo { display: block; line-height: 0; }
-.logo img { height: 50px; width: auto; border-radius: 0; }
+.logo img { height: 76px; width: auto; border-radius: 0; }
+@media (max-width: 40rem) { .logo img { height: 58px; } }
 .nav { display: flex; flex-wrap: wrap; gap: 0.25rem 1.25rem; list-style: none; margin: 0; padding: 0; }
 .nav a { color: var(--color-text); text-decoration: none; padding-block: 0.25rem; border-bottom: 2px solid transparent; }
 .nav a:hover, .nav a[aria-current="page"] { border-bottom-color: var(--color-accent); }
@@ -91,6 +103,12 @@ main { padding-block: clamp(2rem, 6vw, 3.5rem); }
 /* ---------- Components ---------- */
 .hero { display: flex; align-items: center; gap: var(--space) calc(var(--space) * 1.5); padding-block: 1rem 2rem; max-width: 56rem; }
 .hero-badge { flex: none; width: 160px; height: 160px; border-radius: 0; }
+.brand-swatch { display: flex; align-items: center; gap: 0.75rem; }
+.brand-swatch span { flex: none; width: 3rem; height: 3rem; border-radius: 0.5rem; border: 1px solid var(--color-border); }
+.brand-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr)); gap: 1rem; padding: 0; list-style: none; }
+.brand-grid li { margin: 0; }
+.brand-table { width: 100%; border-collapse: collapse; font-size: 0.95rem; }
+.brand-table th, .brand-table td { text-align: left; padding: 0.4rem 0.5rem; border-bottom: 1px solid var(--color-border); vertical-align: top; }
 @media (max-width: 40rem) { .hero { flex-direction: column; align-items: flex-start; } .hero-badge { width: 120px; height: 120px; } }
 .button {
   display: inline-block; padding: 0.7rem 1.3rem; border: 0; border-radius: 999px;

@@ -1,6 +1,19 @@
 # Jessica Sew Far brand kit
 
-Status: **proposal**. Built from Jessica's Brand HQ notebook (December 2026). Nothing here is final until Jessica picks a direction.
+Status: **FINAL logo chosen 2026-12-23**. It is version 4 of Jessica's own design: the spool, her name, the thread with a loop, the needle, and the tagline "One Stitch, One Mile, One Adventure at a Time".
+
+- **Brand guide (start here):** [jessicasewfar.com/brand/](https://jessicasewfar.com/brand/). It's `noindex`, not in the menu, and has every logo with downloads, colors, fonts, rules and voice.
+- **Source of truth for tools and AI:** [`src/_data/brand.json`](../src/_data/brand.json). The brand page is built from it, so change the brand there.
+- **Files:** [`src/img/brand/kit/`](../src/img/brand/kit/).
+  - `svg/` and `png/`: `logo`, `logo_no-tagline`, `logo_square`, `logo_no-tagline_square` and `icon`, each in green, `_light` and `_cream`.
+  - `social/`: profile picture, YouTube banner, end card, link preview and watermarks.
+- **On the site:**
+  - The header uses `logo_no-tagline`, and the home page uses `icon`.
+  - The favicon, `apple-touch-icon.png` and the link preview `og-default.png` come from the kit.
+  - The site palette is now **D: Thread & Spool**, which matches the logo.
+- **Masters:** the OneDrive folder `Logo/Jessica Sew Far logo final 2026-12-23`. The generator scripts are in Claude project files `logo/tools/jessica-pick/`.
+
+Everything below is the **history** of how the brand was chosen: the earlier directions, palettes and rounds. It's kept for reference and isn't current.
 
 ## The brand in one place
 
