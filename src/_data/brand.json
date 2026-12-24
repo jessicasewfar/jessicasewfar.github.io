@@ -64,6 +64,6 @@
   ],
   "notes": [
     "The logo began as Jessica's own Microsoft Designer draft, redrawn as vector art. AI-generated art generally can't be registered for copyright, so have a designer redraw it before any trademark filing.",
-    "Artwork source and generator scripts: Claude project files logo/tools/jessica-pick/. Masters: OneDrive Logo/Jessica Sew Far logo final 2026-12-23."
+    "Scripts that draw the kit: brand/tools/ in the website repository. Masters: OneDrive Logo/Jessica Sew Far logo final 2026-12-23."
   ]
 }
