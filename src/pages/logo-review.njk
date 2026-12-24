@@ -1,7 +1,7 @@
 ---
 layout: layouts/base.njk
 title: Logo ideas for Jessica to review
-description: Thread-name logo concepts for Jessica Sew Far, round 1. Not final.
+description: "Logo ideas for Jessica Sew Far to review: the JSF spool icon, the final logo and earlier rounds."
 permalink: /logo-review/
 noindex: true
 eleventyExcludeFromCollections: true
@@ -38,6 +38,19 @@ lineart:
     name: "Spool and needle line art, version 1 (for comparison)"
     note: "A new idea from Eric: a quiet, hand-drawn line drawing of a spool and a needle. One sage thread comes off the spool in a single easy curve and goes through the eye of the needle. There are no letters, loops or flourishes, and the needle points down like you asked."
     use: "Profile pictures, favicon, watermark, stickers, or as a picture next to the name"
+icons:
+  - id: jsf-A
+    file: jsf-spool_A-label
+    name: "Icon A: label on the spool"
+    note: "Just the spool, with JSF on top and the tagline on a label wrapped around the thread. The label and the lines of text curve with the spool so it looks round."
+  - id: jsf-B
+    file: jsf-spool_B-wound-words
+    name: "Icon B: words wound on the spool"
+    note: "The tagline takes the place of some of the thread, so the words look wound onto the spool between the green wraps. JSF on top."
+  - id: jsf-C
+    file: jsf-spool_C-badge
+    name: "Icon C: round badge"
+    note: "A smaller spool with JSF on top, inside a circle with the tagline around the edge. Made for round profile pictures, stickers and stamps."
 concepts:
   - id: A1
     file: A1_thread-name_flat-spool
@@ -71,7 +84,7 @@ concepts:
     use: "Browser tab icon, app icon, watermark corner"
 ---
 <h1>Logo ideas: your name in thread</h1>
-<p class="lead">Jessica, here's round 2: A2 with your changes. Round 1 is further down for comparison. Nothing is final until you say so, and this page isn't linked from the site menu.</p>
+<p class="lead">Jessica, the newest ideas are at the top: a small spool logo with JSF and the tagline. Your final logo and the earlier rounds are further down. This page isn't linked from the site menu.</p>
 
 {%- macro concept(c) %}
 <section class="logo-concept" id="{{ c.id }}">
@@ -93,7 +106,35 @@ concepts:
 </section>
 {%- endmacro %}
 
-<aside class="card" role="note"><strong>Final pick (2026-12-23):</strong> version 4 below is now the logo. Every version and download is on the <a href="/brand/">brand guide</a>.</aside>
+{%- macro icon(c) %}
+<section class="logo-concept" id="{{ c.id }}">
+  <h3>{{ c.name }}</h3>
+  <p>{{ c.note }}</p>
+  <div class="logo-stage logo-stage-light">
+    <img src="/img/brand/icon-concepts/{{ c.file }}.svg" alt="{{ c.name }} on a light background" loading="lazy" style="max-height:18rem">
+  </div>
+  <div class="logo-stage logo-stage-dark">
+    <img src="/img/brand/icon-concepts/{{ c.file }}_light.svg" alt="{{ c.name }}, light version on a dark background" loading="lazy" style="max-height:18rem">
+  </div>
+  <div class="logo-stage logo-stage-light" aria-label="Small sizes">
+    <img src="/img/brand/icon-concepts/{{ c.file }}.svg" alt="" style="height:96px;display:inline-block;margin:0 1rem">
+    <img src="/img/brand/icon-concepts/{{ c.file }}.svg" alt="" style="height:48px;display:inline-block;margin:0 1rem">
+    <img src="/img/brand/icon-concepts/{{ c.file }}.svg" alt="" style="height:32px;display:inline-block;margin:0 1rem">
+  </div>
+  <p class="logo-downloads">Downloads:
+    <a href="/img/brand/icon-concepts/{{ c.file }}.png" download>PNG (green, transparent)</a> ·
+    <a href="/img/brand/icon-concepts/{{ c.file }}_light.png" download>PNG (light)</a> ·
+    <a href="/img/brand/icon-concepts/{{ c.file }}_cream.png" download>PNG (cream)</a> ·
+    <a href="/img/brand/icon-concepts/{{ c.file }}.svg" download>SVG</a>
+  </p>
+</section>
+{%- endmacro %}
+
+<h2 id="jsf-icon">New: small spool logo with JSF and the tagline (2026-12-23)</h2>
+<p>Three ways to put JSF on top of the spool and the tagline on the spool. The third row of each shows it at small sizes. The tagline gets hard to read below about 100 pixels, so the plain spool stays the browser tab icon.</p>
+{%- for c in icons %}{{ icon(c) }}{%- endfor %}
+
+<aside class="card" role="note"><strong>Final pick (2026-12-23):</strong> version 4 below is now the logo, with the tagline, and it's in the website header. Every version and download is on the <a href="/brand/">brand guide</a>.</aside>
 
 <h2 id="your-pick">Your pick: new tagline</h2>
 <p>The one you liked, with the tagline changed to "One Stitch, One Mile, One Adventure at a Time". Square versions for profile pictures are in the OneDrive Logo folder.</p>

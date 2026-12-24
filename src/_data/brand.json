@@ -24,8 +24,8 @@
     { "role": "Body text on the website", "font": "System sans-serif", "note": "The phone's or computer's own font." }
   ],
   "logos": [
-    { "id": "logo", "name": "Main logo", "file": "logo", "use": "Website, YouTube banner, video end cards, flyers, business cards." },
-    { "id": "logo-no-tagline", "name": "Logo without tagline", "file": "logo_no-tagline", "use": "Website header, watermark on videos and photos, anywhere small." },
+    { "id": "logo", "name": "Main logo", "file": "logo", "use": "The default: website header, YouTube banner, video end cards, flyers, business cards. Use this one wherever it fits." },
+    { "id": "logo-no-tagline", "name": "Logo without tagline", "file": "logo_no-tagline", "use": "Only where the tagline can't be read: video watermark, very small spaces." },
     { "id": "logo-square", "name": "Square logo", "file": "logo_square", "use": "Square posts and anywhere a square space needs the whole logo." },
     { "id": "logo-no-tagline-square", "name": "Square logo without tagline", "file": "logo_no-tagline_square", "use": "Square spaces at small sizes." },
     { "id": "icon", "name": "Spool icon", "file": "icon", "use": "Profile pictures, favicon, app icon, stickers. Use when the full logo would be too small to read." }
@@ -45,6 +45,7 @@
     { "file": "social/watermark_light_1200.png", "name": "Watermark (light)", "use": "Corner of dark videos and photos." }
   ],
   "rules": [
+    "Use the logo with the tagline wherever it fits. The tagline is part of the brand.",
     "Leave clear space around the logo at least half the height of the spool.",
     "Smallest sizes: main logo 240 px (2 in) wide, logo without tagline 160 px (1.25 in) wide, spool icon 32 px.",
     "Use the green logo on light backgrounds and the light logo on dark ones. On busy photos, put it on a cream or forest panel.",
