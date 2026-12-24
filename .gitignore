@@ -2,3 +2,5 @@ node_modules/
 _site/
 .DS_Store
 .env
+__pycache__/
+brand/tools/fonts/
