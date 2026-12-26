@@ -4,11 +4,11 @@ Source for [jessicasewfar.com](https://jessicasewfar.com): sewing tips and trick
 
 Built with [Eleventy](https://www.11ty.dev/) and published to GitHub Pages by GitHub Actions. Posts are Markdown files, edited either in Git or in the browser through [Pages CMS](https://pagescms.org/).
 
-## Next.js version (in development)
+## Next.js site
 
-A Next.js + Tailwind CSS version of the site is being built in [`web/`](web/README.md). It reads the same
-content in `src/`, so writing posts in Pages CMS doesn't change. It isn't deployed: the live site is still
-the Eleventy build below until the switch-over described in `web/README.md`.
+The live site is built from [`web/`](web/README.md) (Next.js + Tailwind CSS) by `.github/workflows/deploy.yml`.
+It reads the content in `src/`, so writing posts in Pages CMS works as before. The Eleventy files below are
+kept for now as the rollback path (see `web/README.md`) and will be removed in a later change.
 
 ## Writing a post (browser, no Git needed)
 
