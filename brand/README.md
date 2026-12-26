@@ -8,7 +8,7 @@ Status: **FINAL logo chosen 2026-12-23**. It is version 4 of Jessica's own desig
   - `svg/` and `png/`: `logo`, `logo_no-tagline`, `logo_square`, `logo_no-tagline_square`, `badge` and `icon`, each in green, `_light` and `_cream`.
   - `social/`: profile picture, YouTube banner, end card, link preview and watermarks.
 - **On the site:**
-  - The header uses `logo`, with the tagline, and the home page uses `badge`, the round JSF spool (Eric, 2026-12-23, "for now"). All three JSF spool ideas stay on [/logo-review/](https://jessicasewfar.com/logo-review/) for Jessica.
+  - The header uses `logo`, with the tagline, and the home page uses `badge`, the round JSF spool (Eric, 2026-12-23, "for now").
   - The favicon, `apple-touch-icon.png` and the link preview `og-default.png` come from the kit.
   - The site palette is now **D: Thread & Spool**, which matches the logo.
 - **Masters:** the OneDrive folder `Logo/Jessica Sew Far logo final 2026-12-23`. The scripts that draw the kit are in [`tools/`](tools/README.md).
@@ -44,7 +44,7 @@ The website on this branch uses Direction 2 so it can be seen in place. Switchin
 
 Jessica's own logo drafts (Canva and Microsoft Designer, kept in the OneDrive `Logo` folder) all show a spool and a needle joined by thread. Her wish: **her name written in one unbroken thread, from the spool to the needle**. Every letter joins the next: J runs into e, the F crossbar runs into the a, the capital S is drawn by the thread as a cursive S that runs into "ew", and the i has no dot (a loose dot would be a second piece of thread). Status: **for Jessica's review**, nothing final.
 
-Review page: [jessicasewfar.com/logo-review/](https://jessicasewfar.com/logo-review/) (not in the menu, `noindex`, left out of the sitemap). Anyone with the link can see it.
+The review page (`/logo-review/`) was removed on 2026-12-26 once the logo was final. The concept files below are kept for reference.
 
 | Concept | File stem | Idea | Best for |
 |---|---|---|---|

@@ -4,6 +4,12 @@ Source for [jessicasewfar.com](https://jessicasewfar.com): sewing tips and trick
 
 Built with [Eleventy](https://www.11ty.dev/) and published to GitHub Pages by GitHub Actions. Posts are Markdown files, edited either in Git or in the browser through [Pages CMS](https://pagescms.org/).
 
+## Next.js version (in development)
+
+A Next.js + Tailwind CSS version of the site is being built in [`web/`](web/README.md). It reads the same
+content in `src/`, so writing posts in Pages CMS doesn't change. It isn't deployed: the live site is still
+the Eleventy build below until the switch-over described in `web/README.md`.
+
 ## Writing a post (browser, no Git needed)
 
 1. Sign in at [app.pagescms.org](https://app.pagescms.org) and open this repository.
