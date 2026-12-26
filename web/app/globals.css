@@ -1,0 +1,63 @@
+@import "tailwindcss";
+
+/*
+  Jessica Sew Far brand tokens (palette D, "Thread & Spool").
+  Source of truth: ../src/_data/brand.json and /brand/. Change colors there first,
+  then here. Each token becomes a Tailwind utility: bg-cream, text-spool, border-thread...
+*/
+@theme {
+  --color-spool: #1e2a18;    /* Spool Green: logo, main text */
+  --color-sage: #4d6b42;     /* Deep Sage: links and buttons (passes contrast on cream/white) */
+  --color-sage-dark: #3e5735;/* hover state for Deep Sage */
+  --color-thread: #818d6d;   /* Thread Sage: lines and decoration only, never text */
+  --color-tagline: #515449;  /* Tagline Grey-Green: secondary text */
+  --color-cream: #f7f3ee;    /* Cream: page background */
+  --color-forest: #2c4434;   /* Forest: dark panels behind the light logo */
+  --color-light-cream: #f3f0eb;
+  --color-light-sage: #c9d8c3;
+  --color-line: #e4dfd5;     /* borders on cream */
+
+  --font-heading: Georgia, "Iowan Old Style", "Palatino Linotype", serif;
+  --font-sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+@layer base {
+  html { -webkit-text-size-adjust: 100%; }
+  body { @apply bg-cream text-spool font-sans text-[1.0625rem] leading-[1.65]; }
+  h1, h2, h3 { @apply font-heading font-semibold leading-tight text-spool; }
+  a { @apply text-sage underline underline-offset-[0.15em] hover:decoration-2; }
+  :focus-visible { @apply outline-3 outline-offset-3 outline-sage rounded-xs; }
+}
+
+@layer components {
+  /* A running-stitch line in Thread Sage: the brand's divider. */
+  .stitch { @apply border-t-2 border-dashed border-thread; }
+
+  .btn {
+    @apply inline-block rounded-full bg-sage px-5 py-2.5 font-semibold text-white no-underline
+      transition-colors hover:bg-sage-dark;
+  }
+  .btn-outline {
+    @apply inline-block rounded-full px-5 py-2.5 font-semibold text-sage no-underline
+      ring-2 ring-inset ring-sage transition-colors hover:bg-sage hover:text-white;
+  }
+  .card { @apply rounded-xl border border-line bg-white p-5; }
+  .card h2 a, .card h3 a { @apply text-spool no-underline hover:text-sage; }
+
+  /* Long-form text from Markdown (posts, about, privacy). */
+  .prose { @apply max-w-2xl; }
+  .prose > * + * { @apply mt-4; }
+  .prose h2 { @apply mt-10 text-2xl; }
+  .prose h3 { @apply mt-8 text-xl; }
+  .prose ul { @apply list-disc pl-6; }
+  .prose ol { @apply list-decimal pl-6; }
+  .prose li + li { @apply mt-1; }
+  .prose blockquote { @apply border-l-4 border-thread pl-4 italic text-tagline; }
+  .prose img { @apply rounded-xl; }
+  .prose code { @apply rounded bg-light-cream px-1 text-[0.9em]; }
+  .prose hr { @apply my-8 border-t-2 border-dashed border-thread; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * { transition: none !important; animation: none !important; }
+}

@@ -1,0 +1,29 @@
+# Builds the Next.js version in web/ on pull requests that touch it.
+# It only checks; nothing is deployed (the live site still deploys from deploy.yml).
+name: Check Next.js site
+
+on:
+  pull_request:
+    paths: ["web/**", "src/**", ".github/workflows/web-check.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: web
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+          cache-dependency-path: web/package-lock.json
+      - run: npm ci
+      - run: npm run lint
+      - run: npm run typecheck
+      - run: npm run build
