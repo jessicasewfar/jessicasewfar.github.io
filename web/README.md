@@ -47,6 +47,7 @@ lib/
   content.ts         reads the Markdown collections; slugs and dates follow Eleventy's rules
   markdown.ts        markdown-it, same engine and options as Eleventy
   youtube.ts         YouTube id parser for privacy-enhanced embeds
+components/shop/, lib/shop/   the online shop (below)
 app/globals.css      Tailwind import and the brand tokens
 scripts/             asset sync before builds, placeholder clean-up after
 ```
@@ -61,6 +62,33 @@ Brand tokens are in `app/globals.css` under `@theme` and become Tailwind classes
 - Logos are the files in `../src/img/brand/kit/`, never the name retyped in a font.
 - Thread Sage (`thread`) is for lines and decoration only: it's too light for text.
 - The running-stitch divider (`.stitch`, dashed Thread Sage) is the recurring motif.
+
+## The online shop
+
+The shop's pages (`/shop/`, `/products/`, `/products/item/`, `/cart/`, `/checkout/`, `/order/`) and the cart in the header get
+everything from [Medusa](https://docs.medusajs.com), a separate service in the private `JSF-Platform` repository. Its
+`docs/online-shop.md` explains how it is built, run and deployed.
+
+**It is off unless the site is built with these.** Without them the menu has no shop, there is no cart, and the pages say that the
+shop isn't open yet. All of them are public, and end up in the browser. Never put a secret key here.
+
+| Setting | What it is |
+|---|---|
+| `NEXT_PUBLIC_MEDUSA_URL` | The shop's address, such as `https://shop.example.com` |
+| `NEXT_PUBLIC_MEDUSA_KEY` | The shop's **Website** channel key, `pk_...` |
+| `NEXT_PUBLIC_STRIPE_KEY` | Stripe's **publishable** key, `pk_test_...`. Without it people can fill a cart, but not pay |
+| `NEXT_PUBLIC_BASE_PATH` | Only for a test copy that is served from a folder |
+
+To open the shop on the live site, add the first three as repository **variables** and pass them to the build step in
+`.github/workflows/deploy.yml`. Before that, the shop needs everything under "Before the first real order" in its own documentation,
+and the privacy policy has to describe orders and payments.
+
+- **Prices and stock are never in the built files.** The browser asks Medusa, so a change in the admin shows at once.
+- **One page serves every product** (`/products/item/?name=...`), because a static export can't add pages after it is built.
+  Search engines see less of a product that way. If that matters later, build a page for each product too.
+- `lib/shop/api.ts` is the only code that talks to Medusa. `components/shop/CartProvider.tsx` keeps the cart: only its ID is stored
+  in the browser.
+- **Shop** (what Jessica sells) and **Shops** (quilt shops she visits) are different pages.
 
 ## Rolling back to Eleventy
 
