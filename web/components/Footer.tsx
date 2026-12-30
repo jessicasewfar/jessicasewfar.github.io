@@ -1,5 +1,6 @@
 import Link from "next/link";
 import Socials from "./Socials";
+import { basePath } from "@/lib/base-path";
 import { site } from "@/lib/site";
 
 export default function Footer() {
@@ -11,7 +12,7 @@ export default function Footer() {
         <p>
           <Link href="/privacy/" className="text-tagline">Privacy</Link> ·{" "}
           <Link href="/disclosure/" className="text-tagline">Affiliate disclosure</Link> ·{" "}
-          <a href="/feed.xml" className="text-tagline">RSS</a>
+          <a href={`${basePath}/feed.xml`} className="text-tagline">RSS</a>
         </p>
         <p>&copy; {new Date().getFullYear()} {site.author.name}</p>
       </div>

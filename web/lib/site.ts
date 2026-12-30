@@ -1,6 +1,7 @@
 // Site-wide data, read from the same JSON files the Eleventy site and Pages CMS use.
 import { readFileSync } from "node:fs";
 import { join } from "node:path";
+import { shopIsOn } from "./shop/config";
 
 export const SRC = join(process.cwd(), "..", "src");
 
@@ -40,7 +41,9 @@ export type Brand = {
 };
 
 export const site = readJson<Site>("_data/site.json");
-export const navigation = readJson<NavItem[]>("_data/navigation.json");
+const SHOP_PAGES: NavItem[] = [{ label: "Shop", url: "/shop/" }, { label: "Products", url: "/products/" }];
+/** The shop's pages are added here, not in navigation.json: the Eleventy site has no shop. */
+export const navigation = [...(shopIsOn ? SHOP_PAGES : []), ...readJson<NavItem[]>("_data/navigation.json")];
 export const series = readJson<Series[]>("_data/series.json");
 export const brand = readJson<Brand>("_data/brand.json");
 /** Channels with a link filled in. A blank url hides the channel. */

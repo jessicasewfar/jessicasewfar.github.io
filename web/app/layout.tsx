@@ -1,6 +1,10 @@
 import type { Metadata } from "next";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
+import CartDrawer from "@/components/shop/CartDrawer";
+import CartProvider from "@/components/shop/CartProvider";
+import { basePath } from "@/lib/base-path";
+import { shopIsOn } from "@/lib/shop/config";
 import { navigation, site } from "@/lib/site";
 import "./globals.css";
 
@@ -15,10 +19,10 @@ export const metadata: Metadata = {
   },
   icons: {
     icon: [
-      { url: "/favicon.svg", type: "image/svg+xml" },
-      { url: "/favicon-32.png", type: "image/png", sizes: "32x32" },
+      { url: `${basePath}/favicon.svg`, type: "image/svg+xml" },
+      { url: `${basePath}/favicon-32.png`, type: "image/png", sizes: "32x32" },
     ],
-    apple: "/apple-touch-icon.png",
+    apple: `${basePath}/apple-touch-icon.png`,
   },
   alternates: { types: { "application/atom+xml": [{ url: "/feed.xml", title: site.title }] } },
 };
@@ -33,11 +37,14 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         >
           Skip to content
         </a>
-        <Header nav={navigation} title={site.title} />
-        <main id="main" className="mx-auto w-full max-w-6xl flex-1 px-4 py-10 sm:px-6 sm:py-14">
-          {children}
-        </main>
-        <Footer />
+        <CartProvider>
+          <Header nav={navigation} title={site.title} />
+          <main id="main" className="mx-auto w-full max-w-6xl flex-1 px-4 py-10 sm:px-6 sm:py-14">
+            {children}
+          </main>
+          <Footer />
+          {shopIsOn && <CartDrawer />}
+        </CartProvider>
         {site.analytics.goatcounterCode && (
           <script
             data-goatcounter={`https://${site.analytics.goatcounterCode}.goatcounter.com/count`}

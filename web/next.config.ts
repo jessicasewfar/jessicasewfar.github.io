@@ -6,6 +6,8 @@ import type { NextConfig } from "next";
 // so they are left off. See node_modules/next/dist/docs/app/guides/static-exports.md.
 const nextConfig: NextConfig = {
   output: "export",
+  // Empty on the live site. See lib/base-path.ts.
+  basePath: process.env.NEXT_PUBLIC_BASE_PATH || undefined,
   // Matches the Eleventy site's URLs (/tips/welcome/) so links and search results keep working.
   trailingSlash: true,
   // The default image optimizer needs a server; the site serves images as uploaded.
